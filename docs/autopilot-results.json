@@ -1,17 +1,20 @@
 {
   "schema": "canopy-pipeline/1",
   "engine": "0.2.0",
-  "created_at": "2026-11-27T20:29:33.563Z",
+  "created_at": "2026-11-28T18:49:55.355Z",
   "node": "v22.17.1",
   "source_hashes": {
+    "cli.mjs": "8e93f5c6ce755deec1b0406a8b302c2c78fc94abe55e0703f9f46db2f707517e",
     "dist/core.mjs": "3d8a4610bf31ac9a6f01c3a6055eaf5b7a9e8686453e2ca4e2a0bd42038fd9f2",
     "dist/evidence.mjs": "94bc2e9d06b4176551fd05ded3273d0ead6d565b14360adfe6addc1ca496f735",
-    "package.json": "55b88fb0ccb716fa1fc12a561c6c015572e58334116087de5fd91c71b3667e46",
+    "package.json": "780b7d617e14d3dcc360ec0d2c48f6b0727c0ac5c7a600ca367a63b14f5e473a",
     "research/coverage.mjs": "ae43881c7959c7e792b41ad9683f1ad743d36aabf77368ef63101c337e3bd463",
     "research/recording-summary.mjs": "779a2911d95bf78b884b580d5ccac1bf97c60030f172ba0c6c0675c915cf4e68",
     "research/stress-generator.mjs": "b1d01c0b1633865519adac4227ce4ea125627936c72bc260e7726436407225f6",
+    "research/stress-replay.mjs": "b71cc15de37237ada79dff531733cfa69500469fc1c0ed93da16748fa3826e0a",
     "research/window-matching.mjs": "15f87bb7e622a9611dac708545632928974162766b5dccfbdb69a94b5b7973bb",
-    "scripts/autopilot.mjs": "be61af2dd4187a45baf5ab8e032b827dd5d0bb20b69357a03a0d853ed6240350",
+    "scripts/autopilot.mjs": "9eda2f4a66c78bd8ec3dbf2de26f7a8a9f45a2a88ac0dd1c181b2e4d48cddb56",
+    "scripts/replay-stress.mjs": "559fefbb676f951128e53ad497593e4e2e12095f8a66215f23ebb2a84905cd70",
     "scripts/run-pipeline.mjs": "ab70cb85ebfc198b3909c3fcca23aa279003a4e2be466a2795bf493a88f03172",
     "scripts/source-hashes.mjs": "a96daca244336a761f16c05ce32012dbda43defe1673eb008171ca01c2070fcf",
     "scripts/stress-evaluate.mjs": "dd09a81088cdd0776abb9cdd261d515c282e4a6114e54c6f3ecc2d6ade6154c7",
@@ -24,12 +27,13 @@
     "tests/recording-summary.test.mjs": "ba22061020b7248b5eb7e423210e3b7366ff8cec147a74963e78b4d07ceb4578",
     "tests/server.test.mjs": "acf39c08c750b8af955753287c334545d7e03c78aff15488754356a125b667cb",
     "tests/source-hashes.test.mjs": "957237c36edc696ea6e353bc49cb92d4cf3632bb0e704ad5673fd2a2cbddff85",
+    "tests/stress-replay.test.mjs": "eb5c87d4cf292617070e1050ebdef4c7784e7869becbc1df31acde26ff77248d",
     "tests/stress.test.mjs": "0a9b2c80ba2a4ab618bf3374991abb3d533e4430979bc25f86e212d795cca0fb",
     "tests/window-matching.test.mjs": "74e2909678e0fbf8043a00c8ae1d29de48d4db0f7799e01277539c76f5aa6412"
   },
   "tests_passed": true,
   "verification": {
-    "test_file_count": 10,
+    "test_file_count": 11,
     "test_files": [
       "tests/core.test.mjs",
       "tests/coverage.test.mjs",
@@ -39,6 +43,7 @@
       "tests/recording-summary.test.mjs",
       "tests/server.test.mjs",
       "tests/source-hashes.test.mjs",
+      "tests/stress-replay.test.mjs",
       "tests/stress.test.mjs",
       "tests/window-matching.test.mjs"
     ]

@@ -100,3 +100,17 @@ The tests save screenshots and a synthetic capsule to `docs/`. Only Chrome has b
 [The validation plan](docs/validation-plan.md) separates simulation, device replay, controlled bench tests, and consented field research. Future work includes adaptive spatial neighborhoods, uncertainty calibration, a workload-matched control group, correlated-error models, device-clock synchronization, and streamed storage. These are planned, not shipped.
 
 Built for Rishit Pradhan's portfolio with AI-assisted implementation. MIT licensed. Benchmark results document software behavior; they do not imply peer review, a validated medical product, or deployment with real personnel.
+
+
+## Replay a synthetic stress failure
+
+From the extracted local toolkit, select a scenario and seed from `docs/independent-stress-results.json` (including its `recording_diagnostics.worst_recordings` lists):
+
+```sh
+npm run replay:stress -- --scenario correlated-drift --seed 1001 --out replay.json
+node cli.mjs analyze replay.json
+```
+
+The command refuses an existing output file. Choose a new path to retain earlier cases. The export uses the existing `canopy-capsule/1` format and includes default settings, the computed report, synthetic ground truth, exact metrics, expected-domain coverage, and source hashes. Its samples are generated locally; no devices or external model services are accessed. The same seed and source bytes yield the same capsule. It can also be selected through the workbench's existing capsule-file input; browser UI code is unchanged, and the new export was checked through the CLI rather than a new browser run.
+
+Seed 1001 under correlated drift retains 14 nuisance flags without constructed physical truth. `--scenario dropout-event --seed 1011` retains six misses out of seven constructed truth windows. These are known synthetic failures to investigate, not field evidence or held-out performance. Inspecting or tuning on them does not turn them into a fresh test set. Source hashes identify files, not authenticity or an immutable execution environment.
