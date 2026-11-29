@@ -6,7 +6,7 @@ import {sourceHashes} from '../scripts/source-hashes.mjs';
 
 export async function stressReplay({scenario,seed}){
   const dataset=stressRecording({scenario,seed}),truth=physicalWindowTruth(dataset),report=analyze(dataset);
-  const source_hashes=await sourceHashes(['dist/core.mjs','research/stress-generator.mjs','research/coverage.mjs','research/stress-replay.mjs','scripts/source-hashes.mjs','scripts/replay-stress.mjs'],{root:fileURLToPath(new URL('../',import.meta.url))});
+  const source_hashes=await sourceHashes(['dist/core.mjs','research/stress-generator.mjs','research/coverage.mjs','research/stress-replay.mjs','scripts/source-hashes.mjs','scripts/replay-stress.mjs','scripts/write-new-file.mjs'],{root:fileURLToPath(new URL('../',import.meta.url))});
   return {schema:'canopy-capsule/1',dataset,settings:report.settings,report,
     research:{schema:'canopy-stress-replay/1',scenario:dataset.provenance.scenario,seed:dataset.provenance.seed,truth_windows:truth,exact_metrics:evaluate(report,truth),coverage:expectedCoverage(report,dataset.provenance.latent,truth),source_hashes,
       limitation:'Replay of an already inspected synthetic scenario and seed with default analysis settings. Constructed truth is generator metadata, not measured physical evidence. Hashes identify local source bytes, not authenticity. This is not a held-out test, detector improvement or hardware/clinical validation.'}};

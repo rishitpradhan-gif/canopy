@@ -86,3 +86,10 @@ All 54 tests and the 140-recording × nine-analysis regression suite passed; the
 `npm run replay:stress -- --scenario correlated-drift --seed 1001 --out replay.json` exports a deterministic `canopy-capsule/1` for an explicitly selected synthetic scenario/seed. The capsule contains generated samples, default settings, the detector report, constructed truth, exact metrics, coverage states and source hashes. It uses the existing CLI/browser capsule format; CLI loading is regression-tested. Existing output files are refused rather than overwritten. Invalid scenarios, seeds, unknown/duplicate arguments and missing options reject. No runtime API, browser asset or detector setting changed.
 
 Regression cases preserve correlated-drift seed 1001 (14 nuisance flags, no constructed physical truth) and dropout-event seed 1011 (six missed windows out of seven). Replaying these is inspection of already examined failure cases, not a new hold-out cohort or evidence of improved detection. A complete hardware/clinical/causal validation is still absent. Rebuild and verify the toolkit so the new helper and command can run from the extracted download; the private hosted preview does not need an update.
+
+
+## 2026-11-29 atomic failure-case publication
+
+Stress replay now stages complete bytes in a temporary sibling directory and publishes by hard link, refusing an existing destination atomically. Injected partial-write failure leaves no final case; concurrent writers publish exactly one complete case and preserve it. Both regression fixtures are retained. The helper is included in evaluation and capsule provenance. This requires filesystem hard-link support; unsupported filesystems fail rather than falling back to a non-atomic write. Process termination may leave a hidden staging directory; power-loss durability is not guaranteed.
+
+No detector or browser code changed. This is operational reliability for synthetic failure cases, not improved detection or physical validation. No hosted preview or permission change is needed.
