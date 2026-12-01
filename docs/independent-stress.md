@@ -4,7 +4,7 @@ This research branch changes evaluation only. The production detector, browser i
 
 ## What is different
 
-`research/stress-generator.mjs` does not import the detector, its simulator, or its PRNG. It uses a separate xorshift generator, a quadratic activity-to-response relationship, device-specific first-order response delays, and AR(1) noise with Gaussian innovations. Five cases cover nonlinear ordinary behavior, synchronized lagged workload, a shared injected contribution, correlated instrument drift, and a shared event with packet loss.
+`research/stress-generator.mjs` does not import the detector, its simulator, or its PRNG. It uses a separate xorshift generator, a quadratic activity-to-response relationship, device-specific first-order response delays, and AR(1) noise with Gaussian innovations. The five original cases cover nonlinear ordinary behavior, synchronized lagged workload, a shared injected contribution, correlated instrument drift, and a shared event with packet loss.
 
 This is independently implemented generator code, **not independent third-party scientific validation**. The selected dynamics and parameters are invented stress conditions, not a validated physiological model. The generator and evaluator were authored by the same development agent as the detector.
 
@@ -32,7 +32,7 @@ npm run automate
 
 The diagnostic suite records failures without tuning the detector or setting a performance pass threshold. Existing clean-fixture regression gates remain in force. Next: review the generator/truth contract, then prespecify coverage-aware event metrics and hold out new parameters before testing detector changes. No hardware, clinical, causal, or field validation was performed.
 
-Validation: all 41 core/API/challenge/generator/coverage/matching tests passed; all existing 1,260 sensitivity analyses passed their software regression gates; the 100 new diagnostic recordings completed with the shortcomings above retained. Browser checks and a hosted deployment are unnecessary for this evaluation-only branch; runtime/UI files were not changed.
+Original review validation: all 41 core/API/challenge/generator/coverage/matching tests passed; all existing 1,260 sensitivity analyses passed their software regression gates; the 100 new diagnostic recordings completed with the shortcomings above retained. Browser checks and a hosted deployment are unnecessary for this evaluation-only branch; runtime/UI files were not changed.
 
 ## Expected-domain coverage accounting
 
@@ -70,3 +70,14 @@ The `recording_diagnostics` object retains recording denominators next to pooled
 False-flag count quantiles use nearest rank (sorted index ceil(p*n)-1). Median here means that empirical 50th-percentile definition, not interpolation between middle values. For the 20 correlated-drift recordings, every recording has false flags; the median is 11 and p95/max are 14. For the 20 lagged-workload recordings, nine have false flags, the median is zero and p95/max are two. These are summaries of the existing failures, not new physical evidence or uncertainty intervals. Zero-event scenarios retain null recall. Worst seed lists sort by FP descending, FN descending, then seed ascending; they are a navigation aid for replay, not a newly selected evaluation cohort. Do not tune on them and relabel those same seeds as held out.
 
 The exact metrics, coverage partition and tolerance diagnostics remain unchanged. `research/recording-summary.mjs` and the new tests are captured by the existing provenance manifest and run guard. No detector, browser, device connection or clinical claim is added.
+
+
+## Spatially localized shared-instrument bias — December 1, 2026
+
+A sixth case, `cohort-drift`, assigns a common time-varying instrument offset to the four devices in the first spatial group. Its HR traces, activity, geometry, quality and packet schedule exactly match the same-seed shared-event fixture. Unlike that fixture, there is no constructed physical contribution and no 4 °C ambient increase. The response kernel for the shared instrument offset is deliberately the same as the event kernel; this is an adversarial model assumption, not a measured device failure. No actual manufacturer, firmware or hardware cohort was tested.
+
+Across seeds 1001–1020 the current detector emits the same flagged windows for the paired cases: 75 flags, occurring in all 20 cohort-bias recordings, without any physical-event truth in the bias case. Median/p95/max flags per bias recording are 4/4/4. Recall remains null for that zero-truth case. `paired_cohort` in the diagnostic JSON retains the same-seed window comparisons. The ambient readings differ and are available in the schema: these fixtures are **not identical across all observed channels**. The current HR/activity voting rule reports ambient changes but does not use them to gate its verdict.
+
+This demonstrates a spatially localized correlated-error confounder that can pass the current quorum and leave-one-out logic. It does not show the software claimed causation, establish universal non-identifiability, or validate ambient gating as a remedy. Existing five-case outcomes are preserved; adding the sixth case expands the diagnostic suite from 100 to 120 recordings. The clean 140-recording × nine-analysis regression suite is separate. No detector setting was tuned.
+
+Replay the preserved case with `npm run replay:stress -- --scenario cohort-drift --seed 1001 --out cohort.json`; it retains four nuisance flags and zero physical truth windows. The original output-protection and provenance behavior applies. No browser or hosted-preview update is needed for this evaluation-only change.

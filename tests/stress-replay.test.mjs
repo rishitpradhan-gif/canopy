@@ -3,6 +3,7 @@ import {stressReplay} from '../research/stress-replay.mjs';import {analyze} from
 test('failure replay capsules are deterministic and reconstruct the default detector result',async()=>{
  const a=await stressReplay({scenario:'correlated-drift',seed:1001}),b=await stressReplay({scenario:'correlated-drift',seed:1001});assert.deepEqual(a,b);assert.equal(a.schema,'canopy-capsule/1');assert.equal(a.research.exact_metrics.fp,14);assert.equal(a.research.truth_windows.length,0);assert.deepEqual(analyze(a.dataset,a.settings),a.report);assert.ok(a.research.source_hashes['research/stress-replay.mjs']);assert.ok(Buffer.byteLength(JSON.stringify(a))<10*1024*1024);
  const miss=await stressReplay({scenario:'dropout-event',seed:1011});assert.equal(miss.research.exact_metrics.fn,6);assert.equal(miss.research.coverage.truth_windows,7);
+ const cohort=await stressReplay({scenario:'cohort-drift',seed:1001});assert.equal(cohort.research.truth_windows.length,0);assert.equal(cohort.research.exact_metrics.fp,4);assert.deepEqual(analyze(cohort.dataset,cohort.settings),cohort.report);
 });
 test('replay command creates a CLI-readable capsule and refuses overwriting preserved cases',async t=>{
  const dir=await mkdtemp(join(tmpdir(),'canopy-replay-'));t.after(()=>rm(dir,{recursive:true,force:true}));const output=join(dir,'case.json');
