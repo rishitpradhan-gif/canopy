@@ -93,6 +93,8 @@ node server.mjs
 node tests/browser.mjs
 ```
 
+After rebuilding a download with `python3 scripts/package.py`, run `python3 scripts/verify-package.py`. This verifies the advertised SHA-256 against the exact bytes extracted before running CLI/API smoke checks. A mismatch can occur during a rebuild: wait and retry. The checksum detects byte changes; it does not authenticate a publisher.
+
 The tests save screenshots and a synthetic capsule to `docs/`. Only Chrome has been checked. Figma tooling was unavailable because of the existing account quota; the interface was authored directly in HTML/CSS.
 
 ## Develop further

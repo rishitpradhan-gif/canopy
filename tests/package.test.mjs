@@ -25,3 +25,34 @@ runpy.run_path(sys.argv[1],run_name='__main__')`,join(root,'scripts/package.py')
  const temporaryFiles=spawnSync('python3',['-c',`import pathlib,sys;print(len(list(pathlib.Path(sys.argv[1]).glob('.canopy-*'))))`,join(root,'dist/downloads')],{encoding:'utf8'});assert.equal(temporaryFiles.stdout.trim(),'0');
 await rm(join(root,'README.md'));await symlink(join(root,'docs/pipeline-failures/local.json'),join(root,'README.md'));const rejected=spawnSync('python3',[join(root,'scripts/package.py')],{encoding:'utf8'});assert.notEqual(rejected.status,0);assert.match(rejected.stderr,/regular file/);assert.deepEqual(await readFile(archive),before,'invalid required input must not truncate the last archive');
 });
+
+test('download verification rejects stale or malformed checksums before opening archive bytes',async t=>{
+ const root=await mkdtemp(join(tmpdir(),'canopy-checksum-'));t.after(()=>rm(root,{recursive:true,force:true}));
+ await copyFile(new URL('../scripts/verify_download.py',import.meta.url),join(root,'verify_download.py'));
+ const run=spawnSync('python3',['-c',`from pathlib import Path
+import hashlib, io, zipfile
+from verify_download import verified_archive
+p=Path('canopy-local.zip'); sums=Path('SHA256SUMS.txt')
+with zipfile.ZipFile(p,'w') as z: z.writestr('canopy/README.md','synthetic')
+original=p.read_bytes(); digest=hashlib.sha256(original).hexdigest()
+sums.write_text(digest+'  canopy-local.zip\\n')
+assert verified_archive(p,sums)==original
+# A ZIP with trailing bytes still passes CRC, but is not the advertised download.
+p.write_bytes(original+b'changed')
+assert zipfile.ZipFile(p).testzip() is None
+try: verified_archive(p,sums)
+except ValueError as e: assert 'checksum mismatch' in str(e)
+else: raise AssertionError('stale checksum accepted')
+p.write_bytes(original)
+for text in [digest+'  other.zip\\n', digest+'  canopy-local.zip\\n'+digest+'  canopy-local.zip\\n','not a checksum',digest.upper()+'  canopy-local.zip\\n']:
+ sums.write_text(text)
+ try: verified_archive(p,sums)
+ except ValueError: pass
+ else: raise AssertionError('malformed checksum accepted')
+sums.unlink()
+try: verified_archive(p,sums)
+except FileNotFoundError: pass
+else: raise AssertionError('missing checksum accepted')
+print('checksum guards passed')`],{cwd:root,encoding:'utf8'});
+ assert.equal(run.status,0,run.stderr);assert.match(run.stdout,/checksum guards passed/);
+});

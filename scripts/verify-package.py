@@ -3,11 +3,13 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from urllib.request import urlopen
-import subprocess, os, socket, time, json
+import subprocess, os, socket, time, json, io
+from verify_download import verified_archive
 
 root = Path(__file__).resolve().parents[1]
 with TemporaryDirectory(prefix='canopy-package-') as temp:
-    with ZipFile(root/'dist/downloads/canopy-local.zip') as z:
+    snapshot = verified_archive(root/'dist/downloads/canopy-local.zip', root/'dist/downloads/SHA256SUMS.txt')
+    with ZipFile(io.BytesIO(snapshot)) as z:
         assert z.testzip() is None
         for name in z.namelist():
             parts = Path(name).parts
@@ -37,7 +39,7 @@ with TemporaryDirectory(prefix='canopy-package-') as temp:
                 time.sleep(.1)
         else:
             raise RuntimeError('Extracted app did not start')
-        print(json.dumps({'zip_integrity':'passed','extracted_cli':'passed','extracted_challenge':'passed','extracted_app':'passed','shared_windows':6}))
+        print(json.dumps({'download_sha256':'passed','zip_integrity':'passed','extracted_cli':'passed','extracted_challenge':'passed','extracted_app':'passed','shared_windows':6}))
     finally:
         p.terminate()
         p.communicate(timeout=5)
