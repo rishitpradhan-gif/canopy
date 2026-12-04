@@ -10,7 +10,7 @@ The owner requested a daily development run. A native app heartbeat named **Deve
 npm run automate
 ```
 
-On this review branch this discovers all test modules (61 tests currently), runs 140 seeded recordings × nine analyses, then writes a separate 100-recording nonlinear stress evaluation. Reports include source hashes, settings, seeds, outcomes, and explicit clean-fixture regression gates. Failed gates must block release; preserve the failure report. The stress results are diagnostic, without a performance pass threshold. Run the Chrome test when browser-facing behavior changes. A preview on port 4435 is needed for that test; stop owned previews afterward.
+On this review branch this discovers all test modules (62 tests currently), runs 140 seeded recordings × nine analyses, then writes a separate 140-recording nonlinear stress evaluation. Reports include source hashes, settings, seeds, outcomes, and explicit clean-fixture regression gates. Failed gates must block release; preserve the failure report. The stress results are diagnostic, without a performance pass threshold. Run the Chrome test when browser-facing behavior changes. A preview on port 4435 is needed for that test; stop owned previews afterward.
 
 The optional scientific environment can be recreated with Python 3.12+ in a disposable environment, installing `research/requirements-lock.txt`, then running `python research/compare.py`. Do not add those packages to the zero-dependency runtime. Four library stacks are exercised, not external language models. `docs/stack-comparison.json` describes the incompatible objectives and limits of their exploratory scores.
 
@@ -111,3 +111,12 @@ The extracted-toolkit verifier previously checked ZIP CRCs but never checked the
 This detects a mismatched archive/checksum pair during rebuilds; it does not make the two-file publication atomic, authenticate the publisher, sign the release, or prove source-to-binary equivalence. Runtime, browser and detector code are unchanged. No hosted preview or sharing change is needed for this review-branch release-verification improvement.
 
 Validation passed: 61 core/API/research/packaging tests through the pipeline, 140 seeded recordings × nine analyses, and all 120 diagnostic stress recordings. Prior stress records and summaries remained exactly unchanged, preserving known misses and nuisance flags. The rebuilt toolkit passed SHA-256, ZIP integrity, extracted CLI/challenge and loopback-server checks. Browser tests were not repeated because interface/runtime assets are unchanged. All evidence remains synthetic.
+
+
+## 2026-12-04 calibration-only coverage challenge
+
+Added `baseline-starved`, paired with `shared-event` by omitting only the pre-120 s calibration packets of S001, S004 and S007. The other nine devices retain calibration; every received post-baseline packet and the full latent schedule/truth stay identical to the event pair. Tests cover all twenty seeds and replay capsules. The evaluator records excluded devices and paired coverage diagnostics separately. This is deliberately constructed calibration loss, not observed device behavior or a new held-out cohort. Runtime detector and browser code remain unchanged.
+
+Implementation began during the interrupted December 3 run. Disk exhaustion prevented its full pipeline; no release or successful validation was claimed for that attempt.
+
+Validation passed: all 62 core/API/research/packaging tests, 140 sensitivity recordings × nine analyses, and 140 diagnostic stress recordings. All original 120 diagnostic records and summaries remain byte-equivalent as parsed data; the twenty added pairs retain identical truth and seven uncovered truth windows each. The complete-calibration pairs recovered 75/140 windows; the calibration-starved pairs recovered 0/140, all lacking eligible evidence. The downloadable toolkit passed SHA-256, ZIP, extracted CLI/challenge and loopback checks. These are simulated coverage failures, not physical, clinical or causal validation. Browser assets and the private hosted preview are unchanged, so no browser rerun or preview deployment is appropriate.

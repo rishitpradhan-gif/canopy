@@ -81,3 +81,18 @@ Across seeds 1001–1020 the current detector emits the same flagged windows for
 This demonstrates a spatially localized correlated-error confounder that can pass the current quorum and leave-one-out logic. It does not show the software claimed causation, establish universal non-identifiability, or validate ambient gating as a remedy. Existing five-case outcomes are preserved; adding the sixth case expands the diagnostic suite from 100 to 120 recordings. The clean 140-recording × nine-analysis regression suite is separate. No detector setting was tuned.
 
 Replay the preserved case with `npm run replay:stress -- --scenario cohort-drift --seed 1001 --out cohort.json`; it retains four nuisance flags and zero physical truth windows. The original output-protection and provenance behavior applies. No browser or hosted-preview update is needed for this evaluation-only change.
+
+## Missing calibration with intact event packets
+
+`baseline-starved` removes only the first 120 seconds of S001, S004 and S007 from the `shared-event` fixture. Every post-baseline packet, including event-period packets, is identical to the paired event recording. The complete counterfactual schedule and seven truth windows per recording also remain identical. The other nine devices preserve the original global time origin and their calibration packets. No extra random draws are consumed by this fixed omission mask.
+
+Across seeds 1001–1020, those three devices have no fitted baseline and are excluded. The remaining event-cell device cannot meet the three-peer minimum: all 140 constructed truth windows lack eligible evidence, with zero shared flags in that cell. The paired complete-calibration recordings recover 75 of those 140 truth windows. These are software observations under an invented calibration-loss condition, not measurements of late-joining wearables or a statistical estimate for real devices. Absence of a flag must not be read as absence of an event.
+
+The diagnostic suite now contains 140 recordings. `paired_baseline.comparisons` retains per-seed truth equality, excluded devices, paired true positives, event coverage and misses without eligible evidence. Eligibility uses the supplied latent observation domain, which would need an external schedule in real data. The existing detector and thresholds are unchanged; this is a coverage challenge, not an accuracy improvement or a held-out evaluation.
+
+Replay the preserved zero-recovery case:
+
+```sh
+npm run replay:stress -- --scenario baseline-starved --seed 1001 --out baseline-miss.json
+node cli.mjs analyze baseline-miss.json
+```

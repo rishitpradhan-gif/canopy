@@ -20,3 +20,22 @@ test('spatially localized cohort bias reproduces event HR votes without construc
  const votes=report=>report.windows.map(({start_s,cell,eligible,votes,detected,robust,leave_one_out})=>({start_s,cell,eligible,votes,detected,robust,leave_one_out}));
  assert.deepEqual(votes(a),votes(b));assert.deepEqual(a.summary,b.summary);assert.ok(b.summary.shared_windows>0);
 });
+
+test('baseline-starved pairing removes calibration only while retaining received event packets and latent truth',async()=>{
+ const {expectedCoverage}=await import('../research/coverage.mjs');
+ for(let seed=1001;seed<=1020;seed++){
+ const full=stressRecording({scenario:'shared-event',seed});
+ const starved=stressRecording({scenario:'baseline-starved',seed});
+ const uncalibrated=new Set(['S001','S004','S007']);
+ assert.deepEqual(starved,stressRecording({scenario:'baseline-starved',seed}));
+ assert.deepEqual(starved.samples,full.samples.filter(r=>!(r.t_s<120&&uncalibrated.has(r.device))));
+ assert.deepEqual(starved.provenance.latent,full.provenance.latent);
+ assert.deepEqual(starved.samples.filter(r=>r.t_s>=120),full.samples.filter(r=>r.t_s>=120));
+ const truth=physicalWindowTruth(starved);assert.equal(truth.length,7);
+ const report=analyze(starved);assert.deepEqual([...report.baseline.excluded].sort(),[...uncalibrated].sort());
+ const coverage=expectedCoverage(report,starved.provenance.latent,truth);
+ assert.equal(report.summary.shared_windows,0);
+ assert.equal(coverage.event_recall_all,0);
+ assert.equal(coverage.event_windows_without_eligible_evidence,7);
+ }
+});

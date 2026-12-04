@@ -1,5 +1,5 @@
 // Deliberately independent of dist/core.mjs and its simulator/PRNG.
-export const STRESS_CASES=['nonlinear-null','lagged-workload','shared-event','correlated-drift','dropout-event','cohort-drift'];
+export const STRESS_CASES=['nonlinear-null','lagged-workload','shared-event','correlated-drift','dropout-event','cohort-drift','baseline-starved'];
 export function stressRecording({scenario='shared-event',seed=1001}={}){
   if(!STRESS_CASES.includes(scenario)||!Number.isSafeInteger(seed)||seed<1||seed>0xffffffff)throw Error('Invalid stress fixture configuration');
   let state=seed>>>0;
@@ -16,7 +16,7 @@ export function stressRecording({scenario='shared-event',seed=1001}={}){
     if(f===0)response[d]=target; // Avoid an artificial all-device startup transient in the baseline.
     response[d]+= (target-response[d])*(1-Math.exp(-5/(18+d%4*4)));
     noise[d]=.8*noise[d]+normal()*1.1;
-    const physical=['shared-event','dropout-event'].includes(scenario)&&group===0&&t>=300&&t<480;
+    const physical=['shared-event','dropout-event','baseline-starved'].includes(scenario)&&group===0&&t>=300&&t<480;
     const cohortBias=scenario==='cohort-drift'&&group===0&&t>=300&&t<480;
     eventResponse[d]+=(((physical||cohortBias)?20:0)-eventResponse[d])*(1-Math.exp(-5/(20+d%4*5)));
     const drift=scenario==='correlated-drift'&&t>=300&&t<480?18:0;
@@ -24,9 +24,11 @@ export function stressRecording({scenario='shared-event',seed=1001}={}){
     // Ground truth is constructed before packet loss, never from detector output.
     latent.push({device,t_s:t,cell:[group*2,0],physical_signal:scenario!=='cohort-drift'&&eventResponse[d]>=8});
     if(scenario==='dropout-event'&&group===0&&t>=300&&t<540&&uniform()<.65)continue;
+    // Fixed mask consumes no random draws: all retained packets equal the event pair.
+    if(scenario==='baseline-starved'&&[0,3,6].includes(d)&&t<120)continue;
     samples.push(row);
   }
-  return {schema:'canopy/1',name:`Independent stress: ${scenario}, seed ${seed}`,provenance:{kind:'synthetic',generator:'independent-stress/1',scenario,seed,assumptions:{nonlinear_activity:'18u + 38u²',workload_time_constant_s:'18–30',event_time_constant_s:'20–35',noise:'AR(1), coefficient 0.8, Gaussian innovations SD 1.1 bpm',sample_interval_s:5,...(scenario==='cohort-drift'?{cohort_bias:'Four spatially collocated devices share an instrument offset with the same response kernel as the event; no physical contribution or ambient increase.'}:{})},latent},samples};
+  return {schema:'canopy/1',name:`Independent stress: ${scenario}, seed ${seed}`,provenance:{kind:'synthetic',generator:'independent-stress/1',scenario,seed,assumptions:{nonlinear_activity:'18u + 38u²',workload_time_constant_s:'18–30',event_time_constant_s:'20–35',noise:'AR(1), coefficient 0.8, Gaussian innovations SD 1.1 bpm',sample_interval_s:5,...(scenario==='baseline-starved'?{calibration_loss:'S001, S004 and S007 omit all packets before 120 s; every post-baseline packet and latent slot equals the shared-event pair.'}:{}),...(scenario==='cohort-drift'?{cohort_bias:'Four spatially collocated devices share an instrument offset with the same response kernel as the event; no physical contribution or ambient increase.'}:{})},latent},samples};
 }
 
 export function physicalWindowTruth(dataset){

@@ -1,7 +1,7 @@
 {
   "schema": "canopy-independent-stress/3",
   "engine": "0.2.0",
-  "created_at": "2026-12-02T20:06:28.645Z",
+  "created_at": "2026-12-04T17:13:26.666Z",
   "node": "v22.17.1",
   "settings": {
     "baseline_s": 120,
@@ -14,11 +14,11 @@
   },
   "source_hashes": {
     "dist/core.mjs": "3d8a4610bf31ac9a6f01c3a6055eaf5b7a9e8686453e2ca4e2a0bd42038fd9f2",
-    "research/stress-generator.mjs": "2bdb0e05766d589b1e7cc26acafc65f50f837a992ba1a7596873393c85357a7d",
+    "research/stress-generator.mjs": "956eafb280de45730d7805649b4496cd02c80c9b64f7df2f336f2a02fb00013f",
     "research/coverage.mjs": "ae43881c7959c7e792b41ad9683f1ad743d36aabf77368ef63101c337e3bd463",
     "research/window-matching.mjs": "15f87bb7e622a9611dac708545632928974162766b5dccfbdb69a94b5b7973bb",
     "research/recording-summary.mjs": "779a2911d95bf78b884b580d5ccac1bf97c60030f172ba0c6c0675c915cf4e68",
-    "scripts/stress-evaluate.mjs": "19d4011a67d8b9bebc567eb8b599dac1e3992fab1fc08277a958d3c782e5d80f"
+    "scripts/stress-evaluate.mjs": "056d7b589464c50c742c797dddaac10cf74fde42f9bdc7a0a8b7cb135d18250d"
   },
   "seed_range": [
     1001,
@@ -348,6 +348,60 @@
       "fp": 75,
       "fn": 0,
       "recordings_with_flags_without_physical_truth": 20
+    },
+    {
+      "scenario": "baseline-starved",
+      "recordings": 20,
+      "recording_diagnostics": {
+        "recordings": 20,
+        "event_recordings": 20,
+        "no_event_recordings": 0,
+        "pooled_window_recall": 0,
+        "macro_recording_recall": 0,
+        "recordings_with_false_flags": 0,
+        "false_flags_per_recording": {
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "worst_recordings": [
+          {
+            "seed": 1001,
+            "tp": 0,
+            "fp": 0,
+            "fn": 7
+          },
+          {
+            "seed": 1002,
+            "tp": 0,
+            "fp": 0,
+            "fn": 7
+          },
+          {
+            "seed": 1003,
+            "tp": 0,
+            "fp": 0,
+            "fn": 7
+          },
+          {
+            "seed": 1004,
+            "tp": 0,
+            "fp": 0,
+            "fn": 7
+          },
+          {
+            "seed": 1005,
+            "tp": 0,
+            "fp": 0,
+            "fn": 7
+          }
+        ],
+        "limitation": "Descriptive summaries of supplied synthetic recordings. Quantiles use nearest rank; macro recall excludes recordings with no constructed truth windows. Pooled recall weights windows, macro recall weights event-containing recordings equally. Worst cases sort by false flags, then misses, then seed. These are not confidence intervals, held-out performance or physical validation."
+      },
+      "tp": 0,
+      "fp": 0,
+      "fn": 140,
+      "recordings_with_flags_without_physical_truth": 0
     }
   ],
   "records": [
@@ -19161,8 +19215,3253 @@
       ],
       "extrapolated_readings": 52,
       "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1001,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1002,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1003,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1004,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1005,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1006,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1007,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1008,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1009,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1010,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1011,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1012,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1013,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1014,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1015,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1016,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1017,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1018,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1019,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
+    },
+    {
+      "scenario": "baseline-starved",
+      "seed": 1020,
+      "baseline_excluded": [
+        "S001",
+        "S004",
+        "S007"
+      ],
+      "samples": 2088,
+      "truth_windows": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": null,
+      "recall": 0,
+      "reported_windows": 78,
+      "eligible_windows": 51,
+      "eligible_fraction_among_reported": 0.6538461538461539,
+      "coverage": {
+        "schema": "canopy-expected-coverage/1",
+        "expected_windows": 78,
+        "reported_windows": 78,
+        "eligible_windows": 51,
+        "insufficient_reported_windows": 27,
+        "unreported_windows": 0,
+        "abstained_windows": 27,
+        "eligible_fraction_expected": 0.6538461538461539,
+        "truth_windows": 7,
+        "eligible_truth_windows": 0,
+        "event_coverage": 0,
+        "event_recall_all": 0,
+        "event_recall_given_eligible": null,
+        "missed_while_eligible": 0,
+        "event_windows_without_eligible_evidence": 7,
+        "limitation": "Coverage is conditional on supplied expected slots and cell/time alignment. It is not inferred from received packets, and is not a clinical abstention guarantee."
+      },
+      "flagged_windows": [],
+      "expected_truth_windows": [
+        {
+          "start_s": 300,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 330,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 360,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 390,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 420,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 450,
+          "cell": [
+            0,
+            0
+          ]
+        },
+        {
+          "start_s": 480,
+          "cell": [
+            0,
+            0
+          ]
+        }
+      ],
+      "tolerance_diagnostics": [
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 0,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 0,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        },
+        {
+          "schema": "canopy-window-matching/1",
+          "settings": {
+            "time_tolerance_s": 30,
+            "space_tolerance_m": 50,
+            "cell_m": 50
+          },
+          "detected_windows": 0,
+          "truth_windows": 7,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": null,
+          "recall": 0,
+          "f1": null,
+          "matches": [],
+          "limitation": "Maximum-cardinality one-to-one matching of supplied cell/windows. Ties are deterministic, not minimum-distance assignments. Spatial distance is between grid-cell centers, not physical event localization error. Tolerance is not detector improvement, episode recall, or causal/clinical validation."
+        }
+      ],
+      "extrapolated_readings": 29,
+      "missing_packets": 0
     }
   ],
+  "paired_baseline": {
+    "comparisons": [
+      {
+        "seed": 1001,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1002,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 3,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1003,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1004,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1005,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1006,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1007,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1008,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1009,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 3,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1010,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1011,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 2,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1012,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1013,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1014,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1015,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1016,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1017,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1018,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 3,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1019,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      },
+      {
+        "seed": 1020,
+        "event_truth_windows": 7,
+        "starved_truth_windows": 7,
+        "identical_truth_windows": true,
+        "baseline_excluded": [
+          "S001",
+          "S004",
+          "S007"
+        ],
+        "event_tp": 4,
+        "starved_tp": 0,
+        "event_coverage": 0,
+        "misses_without_eligible_evidence": 7
+      }
+    ],
+    "scope": "Calibration-only omission of all pre-120 s packets from three of four event-cell devices. Post-baseline packets and latent truth equal the shared-event pair. This designed missing-calibration stress is not measured device failure, held-out performance or a detector improvement."
+  },
   "paired_cohort": {
     "comparisons": [
       {
