@@ -6,3 +6,5 @@ demo.json
 .research-env/
 __pycache__/
 docs/pipeline-failures/
+
+docs/.pipeline-status.json.lock/

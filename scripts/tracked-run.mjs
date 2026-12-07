@@ -1,6 +1,6 @@
 import {spawnSync} from 'node:child_process';
-import {mkdir,writeFile,rename} from 'node:fs/promises';
-import {dirname,join} from 'node:path';
+import {mkdir,writeFile,rename,rm} from 'node:fs/promises';
+import {dirname,join,basename} from 'node:path';
 import {randomUUID} from 'node:crypto';
 
 // A separate status file prevents old scientific reports from implying that a
@@ -14,6 +14,16 @@ export async function trackedRun(command,args,{statusPath,timeout=600_000}={}){
     await writeFile(temporary,JSON.stringify(value,null,2)+'\n');
     await rename(temporary,path);
   }
+  // Atomic mkdir coordinates wrappers using this same status path. Never
+  // reclaim a lock from PID guesses: interruption requires operator review.
+  const lockPath=join(dirname(statusPath),'.'+basename(statusPath)+'.lock');
+  await mkdir(dirname(statusPath),{recursive:true});
+  try{await mkdir(lockPath);}catch(error){
+    if(error.code==='EEXIST')throw Error('Pipeline already locked: '+lockPath+'. Check for an active run before removing an abandoned lock.');
+    throw error;
+  }
+  try{
+  await writeFile(join(lockPath,'owner.json'),JSON.stringify({id,pid:process.pid,started_at})+'\n');
   await save(statusPath,{...base,status:'running'});
   const result=spawnSync(command,args,{encoding:'utf8',timeout,maxBuffer:4*1024*1024});
   const passed=result.status===0&&!result.error&&!result.signal;
@@ -22,4 +32,5 @@ export async function trackedRun(command,args,{statusPath,timeout=600_000}={}){
   if(!passed)await save(join(dirname(statusPath),'pipeline-failures',`${id}.json`),status);
   await save(statusPath,status);
   return status;
+  }finally{await rm(lockPath,{recursive:true});}
 }

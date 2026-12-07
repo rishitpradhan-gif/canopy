@@ -1,7 +1,7 @@
 {
   "schema": "canopy-pipeline/1",
   "engine": "0.2.0",
-  "created_at": "2026-12-04T17:13:24.344Z",
+  "created_at": "2026-12-07T02:49:02.752Z",
   "node": "v22.17.1",
   "source_hashes": {
     "cli.mjs": "8e93f5c6ce755deec1b0406a8b302c2c78fc94abe55e0703f9f46db2f707517e",
@@ -19,7 +19,7 @@
     "scripts/run-pipeline.mjs": "ab70cb85ebfc198b3909c3fcca23aa279003a4e2be466a2795bf493a88f03172",
     "scripts/source-hashes.mjs": "a96daca244336a761f16c05ce32012dbda43defe1673eb008171ca01c2070fcf",
     "scripts/stress-evaluate.mjs": "056d7b589464c50c742c797dddaac10cf74fde42f9bdc7a0a8b7cb135d18250d",
-    "scripts/tracked-run.mjs": "b8dd8c16f476bf235cc35823caaab674bb9b0ef0adacc6ceecdf3bf5b7243c43",
+    "scripts/tracked-run.mjs": "c55d02583071ea328a7de7f245db5100f19f79dae54ccd1c2deb82fbd79f6ea8",
     "scripts/verify-package.py": "7010c67ce01527b0d5320059b7cb4263d6cd2fac8d269ddb3cf4b8ae0a53fcc1",
     "scripts/verify_download.py": "527dc1576b013479e4dfe2c2c2ede4f7d847e285efaef2fd46412ab7b597a515",
     "scripts/write-new-file.mjs": "ccc2076ba3c8d9a457b9093b962fa50fec8080f9c174a34e1d80a240ac19b834",
@@ -27,7 +27,7 @@
     "tests/coverage.test.mjs": "326bf6c756806d0261933cf179dfede50ca1486dab1575c646be89a8d38a0743",
     "tests/evidence.test.mjs": "7148c1ac1faccda6742c41e51d62f0d5a94ebcfee838d654443107b41b3dcc9f",
     "tests/package.test.mjs": "899dcf8d5b611db02d8da807407a33bc42d85f446c87dc9d162a0b4bbe54a8aa",
-    "tests/pipeline-status.test.mjs": "23a059954fb3a4a6761f09dd6539be1f61723215292c4376385d655eb1da74e6",
+    "tests/pipeline-status.test.mjs": "0affae1e8daf82b03d3283a52ef7b68910559a6b127d0195365a7396d3ea4d7c",
     "tests/recording-summary.test.mjs": "ba22061020b7248b5eb7e423210e3b7366ff8cec147a74963e78b4d07ceb4578",
     "tests/server.test.mjs": "acf39c08c750b8af955753287c334545d7e03c78aff15488754356a125b667cb",
     "tests/source-hashes.test.mjs": "957237c36edc696ea6e353bc49cb92d4cf3632bb0e704ad5673fd2a2cbddff85",
