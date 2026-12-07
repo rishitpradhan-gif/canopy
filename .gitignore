@@ -5,3 +5,6 @@ demo.json
 .DS_Store
 .research-env/
 __pycache__/
+docs/pipeline-failures/
+
+docs/.pipeline-status.json.lock/

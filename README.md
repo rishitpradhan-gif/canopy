@@ -73,6 +73,8 @@ Use **Run nine challenges** in the replay, or run `node cli.mjs challenge record
 
 `npm run automate` runs core/API/challenge tests and 140 seeded recordings through nine analyses each, writes hashed-source evidence to `docs/autopilot-results.json`, and exits unsuccessfully if its explicit regression gates fail. It does not publish code by itself. A separately configured daily development agent continues bounded improvements; details and the next work are in [DEVELOPMENT.md](DEVELOPMENT.md).
 
+This review branch adds a separate [nonlinear stress generator and evaluation](docs/independent-stress.md), including delayed response, autocorrelated noise, nuisance changes, and packet loss. The automation discovers every test module and also records this diagnostic suite. Its failures are retained without adjusting the production detector or implying a performance pass. The hosted preview and downloadable 0.2 release remain unchanged pending review.
+
 [The stack review](docs/ai-stack-review.md) distinguishes four actually executed scientific libraries from documentation-only candidates. The optional comparison runs 75 point-detector fits/rules and 15 offline segmentations across 15 synthetic recordings. It is exploratory and is not a group-event detector leaderboard. Its dependencies are isolated from the zero-dependency runtime.
 
 ```sh
@@ -91,6 +93,8 @@ node server.mjs
 node tests/browser.mjs
 ```
 
+After rebuilding a download with `python3 scripts/package.py`, run `python3 scripts/verify-package.py`. This verifies the advertised SHA-256 against the exact bytes extracted before running CLI/API smoke checks. A mismatch can occur during a rebuild: wait and retry. The checksum detects byte changes; it does not authenticate a publisher.
+
 The tests save screenshots and a synthetic capsule to `docs/`. Only Chrome has been checked. Figma tooling was unavailable because of the existing account quota; the interface was authored directly in HTML/CSS.
 
 ## Develop further
@@ -98,3 +102,25 @@ The tests save screenshots and a synthetic capsule to `docs/`. Only Chrome has b
 [The validation plan](docs/validation-plan.md) separates simulation, device replay, controlled bench tests, and consented field research. Future work includes adaptive spatial neighborhoods, uncertainty calibration, a workload-matched control group, correlated-error models, device-clock synchronization, and streamed storage. These are planned, not shipped.
 
 Built for Rishit Pradhan's portfolio with AI-assisted implementation. MIT licensed. Benchmark results document software behavior; they do not imply peer review, a validated medical product, or deployment with real personnel.
+
+
+## Replay a synthetic stress failure
+
+From the extracted local toolkit, select a scenario and seed from `docs/independent-stress-results.json` (including its `recording_diagnostics.worst_recordings` lists):
+
+```sh
+npm run replay:stress -- --scenario correlated-drift --seed 1001 --out replay.json
+node cli.mjs analyze replay.json
+```
+
+The command refuses an existing output file. Choose a new path to retain earlier cases. The export uses the existing `canopy-capsule/1` format and includes default settings, the computed report, synthetic ground truth, exact metrics, expected-domain coverage, and source hashes. Its samples are generated locally; no devices or external model services are accessed. The same seed and source bytes yield the same capsule. It can also be selected through the workbench's existing capsule-file input; browser UI code is unchanged, and the new export was checked through the CLI rather than a new browser run.
+
+Seed 1001 under correlated drift retains 14 nuisance flags without constructed physical truth. `--scenario dropout-event --seed 1011` retains six misses out of seven constructed truth windows. These are known synthetic failures to investigate, not field evidence or held-out performance. Inspecting or tuning on them does not turn them into a fresh test set. Source hashes identify files, not authenticity or an immutable execution environment.
+
+
+The research-only stress suite also includes `cohort-drift`: a spatially collocated shared-instrument bias matched to the injected event's HR response but without physical-event truth or an ambient increase. All 20 paired seeds produce identical current HR-voting flags; the bias case retains 75 nuisance flags. See [the paired-fixture limitations](docs/independent-stress.md). Run `npm run replay:stress -- --scenario cohort-drift --seed 1001 --out cohort.json` for the four-flag example. This expands the diagnostic suite to 120 synthetic recordings and does not change the detector.
+
+The diagnostic suite also includes `baseline-starved`: three event-cell devices lose calibration packets while every post-baseline packet remains identical to the paired shared-event recording. Across twenty synthetic seeds, all 140 constructed event windows lack eligible evidence. `npm run replay:stress -- --scenario baseline-starved --seed 1001 --out baseline-miss.json` exports one inspectable case. This demonstrates a coverage limitation, not real-device performance; see `docs/independent-stress.md` for the pairing and assumptions.
+
+
+The evaluation wrapper refuses overlapping runs for the same status path. If an interrupted run leaves `docs/.pipeline-status.json.lock/`, inspect `owner.json` and confirm the wrapper and its evaluation child have stopped before manually removing the abandoned directory. Direct execution of evaluator scripts bypasses this coordination; see `DEVELOPMENT.md`.
