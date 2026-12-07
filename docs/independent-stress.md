@@ -96,3 +96,19 @@ Replay the preserved zero-recovery case:
 npm run replay:stress -- --scenario baseline-starved --seed 1001 --out baseline-miss.json
 node cli.mjs analyze baseline-miss.json
 ```
+
+## Inspect calibration support
+
+Replay capsules now include `research.baseline_audit`. Each observed device records received calibration packets, quality-qualified packets, quality rejections, qualified time span, whether a model was fitted, and the failed count/span checks. The audit uses normalized packets after protocol duplicate handling, the global baseline interval, and the configured quality threshold. It distinguishes no received calibration from received packets rejected for quality. Entirely unobserved devices cannot appear without an external device schedule.
+
+The stress report includes `baseline_audits` for the twenty calibration-starved recordings. S001, S004 and S007 each have zero received baseline packets; the other nine retain their fitted models. A fitted model means only that the admission rule passed, not that calibration represents normal activity or gives accurate predictions. The research helper checks admission agreement against recomputed analysis and fails if its description no longer matches the detector rule.
+
+Programmatic inspection of a protocol-valid recording:
+
+```js
+import {analyzeWithBaselineAudit} from './research/baseline-audit.mjs';
+const {report, baseline_audit} = analyzeWithBaselineAudit(dataset);
+console.log(baseline_audit.devices.filter(device => !device.model_fitted));
+```
+
+This adds explanation of existing synthetic exclusions. It does not change detection, repair missing calibration, authenticate a supplied recording, or establish physical/clinical validity.
