@@ -28,3 +28,25 @@ test('calibration-loss replay explains exclusions without changing detection',()
  assert.deepEqual(a.report,analyze(d));assert.deepEqual(a.baseline_audit.devices.filter(x=>!x.model_fitted).map(x=>x.device),['S001','S004','S007']);
  assert(a.baseline_audit.devices.filter(x=>!x.model_fitted).every(x=>x.received_baseline_packets===0));
 });
+
+test('post-baseline support partitions packets and keeps packet support distinct from window eligibility',()=>{
+ const d=stressRecording();d.samples=d.samples.filter(r=>!(r.device==='S001'&&r.t_s<120));
+ for(const r of d.samples){
+  if(['S003','S004','S005'].includes(r.device))r.activity=.5;
+  if(r.t_s>=120){
+   if(r.device==='S002'||r.device==='S001'&&r.t_s===120)r.quality=.1;
+   if(r.device==='S003'||r.device==='S005'&&r.t_s===120)r.activity=.8;
+   if(r.device==='S004')r.activity=.55;
+  }
+ }
+ const {report,baseline_audit:a}=analyzeWithBaselineAudit(d),post=id=>a.devices.find(x=>x.device===id).post_baseline;
+ assert.deepEqual(report,analyze(d));
+ assert.deepEqual([post('S001').received_packets,post('S001').low_quality_packets,post('S001').no_model_packets],[156,1,155]);
+ assert.equal(post('S002').low_quality_packets,156);assert.equal(post('S002').no_model_packets,0);
+ assert.equal(post('S003').outside_activity_support_packets,156);assert.equal(post('S003').eligible_peer_windows,0);
+ assert.equal(post('S004').within_activity_support_packets,156);assert.equal(post('S004').eligible_peer_windows,26);
+ assert.equal(post('S005').within_activity_support_packets,155);assert.equal(post('S005').ineligible_peer_windows,1);assert.equal(post('S005').eligible_peer_windows,25);
+ for(const {post_baseline:p} of a.devices)assert.equal(p.received_packets,p.low_quality_packets+p.no_model_packets+p.outside_activity_support_packets+p.within_activity_support_packets);
+ assert.equal(a.devices.reduce((s,d)=>s+d.post_baseline.low_quality_packets,0),report.quality.low_quality);
+ assert.equal(a.devices.reduce((s,d)=>s+d.post_baseline.outside_activity_support_packets,0),report.quality.extrapolated);
+});

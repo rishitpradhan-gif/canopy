@@ -112,3 +112,9 @@ console.log(baseline_audit.devices.filter(device => !device.model_fitted));
 ```
 
 This adds explanation of existing synthetic exclusions. It does not change detection, repair missing calibration, authenticate a supplied recording, or establish physical/clinical validity.
+
+### After calibration
+
+Each device audit now includes `post_baseline`: received packets partitioned exclusively into low quality, no fitted model, outside the model's activity support, or within activity support. Classification follows the detector's order, so a low-quality packet on an uncalibrated device counts once as low quality. Activity support uses the fitted calibration range plus the existing 0.05 margin. Aggregate low-quality and outside-support counts must agree with the recomputed detector report or the audit fails.
+
+The same object reports eligible and ineligible peer-windows from the detector output, counted per device/cell/time window. Within-support packet count is not vote count: a single unsupported activity packet makes its entire peer-window ineligible, and fewer than two samples also prevents eligibility. These are descriptions of received evidence; they do not infer completely absent windows or devices. Expected-domain coverage still requires the external schedule described above.

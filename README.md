@@ -126,3 +126,5 @@ The diagnostic suite also includes `baseline-starved`: three event-cell devices 
 The evaluation wrapper refuses overlapping runs for the same status path. If an interrupted run leaves `docs/.pipeline-status.json.lock/`, inspect `owner.json` and confirm the wrapper and its evaluation child have stopped before manually removing the abandoned directory. Direct execution of evaluator scripts bypasses this coordination; see `DEVELOPMENT.md`.
 
 Stress replay capsules include `research.baseline_audit`: per-device calibration counts, quality rejections, qualified time span and failed model-admission checks. This distinguishes absent calibration from low-quality or short-span support. See `docs/independent-stress.md`; a fitted model alone does not establish adequate real-world calibration.
+
+The calibration audit also partitions received post-baseline packets by quality, missing model and activity support, with separate eligible/ineligible peer-window counts. Supported packets do not necessarily become votes: one unsupported reading can exclude its whole peer-window. This explains existing evidence loss without changing detector decisions.

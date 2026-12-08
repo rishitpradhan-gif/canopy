@@ -1,7 +1,7 @@
 {
   "schema": "canopy-independent-stress/3",
   "engine": "0.2.0",
-  "created_at": "2026-12-07T17:01:26.550Z",
+  "created_at": "2026-12-08T19:08:28.207Z",
   "node": "v22.17.1",
   "settings": {
     "baseline_s": 120,
@@ -16,7 +16,7 @@
     "dist/core.mjs": "3d8a4610bf31ac9a6f01c3a6055eaf5b7a9e8686453e2ca4e2a0bd42038fd9f2",
     "research/stress-generator.mjs": "956eafb280de45730d7805649b4496cd02c80c9b64f7df2f336f2a02fb00013f",
     "research/coverage.mjs": "ae43881c7959c7e792b41ad9683f1ad743d36aabf77368ef63101c337e3bd463",
-    "research/baseline-audit.mjs": "ba5839bd84897d5dd826648edc483f074c82d237cbce27101cdbe39dba8b5045",
+    "research/baseline-audit.mjs": "9b2b493094f2fc0cd546b412762b8e82b99fb2f6399797f8f68c1bf37561f935",
     "research/window-matching.mjs": "15f87bb7e622a9611dac708545632928974162766b5dccfbdb69a94b5b7973bb",
     "research/recording-summary.mjs": "779a2911d95bf78b884b580d5ccac1bf97c60030f172ba0c6c0675c915cf4e68",
     "scripts/stress-evaluate.mjs": "56cfb103e6bd208262d3f03649487f3afd39bc338d09544be670bd9a2469d3dc"
@@ -22178,6 +22178,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22191,6 +22200,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -22200,6 +22218,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22209,6 +22236,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22222,6 +22258,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22231,6 +22276,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22240,6 +22294,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22253,6 +22316,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -22262,6 +22334,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22271,6 +22352,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22280,6 +22370,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22289,10 +22388,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -22313,6 +22421,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22326,6 +22443,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -22335,6 +22461,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22344,6 +22479,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22357,6 +22501,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22366,6 +22519,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22375,6 +22537,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22388,6 +22559,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -22397,6 +22577,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22406,6 +22595,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22415,6 +22613,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22424,10 +22631,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -22448,6 +22664,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22461,6 +22686,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -22470,6 +22704,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22479,6 +22722,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22492,6 +22744,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22501,6 +22762,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22510,6 +22780,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22523,6 +22802,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -22532,6 +22820,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22541,6 +22838,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22550,6 +22856,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22559,10 +22874,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -22583,6 +22907,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22596,6 +22929,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -22605,6 +22947,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22614,6 +22965,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22627,6 +22987,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22636,6 +23005,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22645,6 +23023,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22658,6 +23045,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -22667,6 +23063,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22676,6 +23081,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22685,6 +23099,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22694,10 +23117,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -22718,6 +23150,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22731,6 +23172,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -22740,6 +23190,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22749,6 +23208,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22762,6 +23230,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22771,6 +23248,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22780,6 +23266,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22793,6 +23288,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -22802,6 +23306,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22811,6 +23324,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22820,6 +23342,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22829,10 +23360,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -22853,6 +23393,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22866,6 +23415,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -22875,6 +23433,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22884,6 +23451,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22897,6 +23473,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22906,6 +23491,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22915,6 +23509,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -22928,6 +23531,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -22937,6 +23549,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22946,6 +23567,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22955,6 +23585,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -22964,10 +23603,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -22988,6 +23636,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23001,6 +23658,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23010,6 +23676,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23019,6 +23694,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23032,6 +23716,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23041,6 +23734,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23050,6 +23752,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23063,6 +23774,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -23072,6 +23792,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23081,6 +23810,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23090,6 +23828,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23099,10 +23846,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -23123,6 +23879,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23136,6 +23901,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23145,6 +23919,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23154,6 +23937,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23167,6 +23959,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23176,6 +23977,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23185,6 +23995,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23198,6 +24017,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -23207,6 +24035,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23216,6 +24053,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23225,6 +24071,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23234,10 +24089,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -23258,6 +24122,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23271,6 +24144,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23280,6 +24162,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23289,6 +24180,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23302,6 +24202,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23311,6 +24220,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23320,6 +24238,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23333,6 +24260,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -23342,6 +24278,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23351,6 +24296,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23360,6 +24314,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23369,10 +24332,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -23393,6 +24365,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23406,6 +24387,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23415,6 +24405,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23424,6 +24423,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23437,6 +24445,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23446,6 +24463,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23455,6 +24481,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23468,6 +24503,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -23477,6 +24521,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23486,6 +24539,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23495,6 +24557,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23504,10 +24575,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -23528,6 +24608,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23541,6 +24630,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23550,6 +24648,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23559,6 +24666,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23572,6 +24688,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23581,6 +24706,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23590,6 +24724,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23603,6 +24746,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -23612,6 +24764,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23621,6 +24782,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23630,6 +24800,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23639,10 +24818,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -23663,6 +24851,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23676,6 +24873,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23685,6 +24891,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23694,6 +24909,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23707,6 +24931,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23716,6 +24949,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23725,6 +24967,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23738,6 +24989,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -23747,6 +25007,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23756,6 +25025,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23765,6 +25043,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23774,10 +25061,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -23798,6 +25094,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23811,6 +25116,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23820,6 +25134,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23829,6 +25152,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23842,6 +25174,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23851,6 +25192,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23860,6 +25210,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23873,6 +25232,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -23882,6 +25250,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23891,6 +25268,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23900,6 +25286,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23909,10 +25304,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -23933,6 +25337,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23946,6 +25359,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -23955,6 +25377,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23964,6 +25395,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -23977,6 +25417,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23986,6 +25435,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -23995,6 +25453,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24008,6 +25475,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -24017,6 +25493,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24026,6 +25511,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24035,6 +25529,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24044,10 +25547,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -24068,6 +25580,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24081,6 +25602,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -24090,6 +25620,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24099,6 +25638,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24112,6 +25660,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24121,6 +25678,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24130,6 +25696,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24143,6 +25718,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -24152,6 +25736,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24161,6 +25754,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24170,6 +25772,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24179,10 +25790,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -24203,6 +25823,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24216,6 +25845,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -24225,6 +25863,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24234,6 +25881,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24247,6 +25903,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24256,6 +25921,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24265,6 +25939,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24278,6 +25961,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -24287,6 +25979,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24296,6 +25997,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24305,6 +26015,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24314,10 +26033,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -24338,6 +26066,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24351,6 +26088,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -24360,6 +26106,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24369,6 +26124,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24382,6 +26146,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24391,6 +26164,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24400,6 +26182,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24413,6 +26204,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -24422,6 +26222,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24431,6 +26240,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24440,6 +26258,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24449,10 +26276,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -24473,6 +26309,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24486,6 +26331,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -24495,6 +26349,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24504,6 +26367,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24517,6 +26389,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24526,6 +26407,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24535,6 +26425,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24548,6 +26447,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -24557,6 +26465,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24566,6 +26483,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24575,6 +26501,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24584,10 +26519,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -24608,6 +26552,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24621,6 +26574,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -24630,6 +26592,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24639,6 +26610,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24652,6 +26632,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24661,6 +26650,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24670,6 +26668,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24683,6 +26690,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -24692,6 +26708,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24701,6 +26726,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24710,6 +26744,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24719,10 +26762,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     },
     {
       "scenario": "baseline-starved",
@@ -24743,6 +26795,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24756,6 +26817,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 6,
+            "within_activity_support_packets": 150,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         },
         {
@@ -24765,6 +26835,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24774,6 +26853,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24787,6 +26875,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24796,6 +26893,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24805,6 +26911,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": null,
           "model_fitted": false,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 156,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 0,
+            "eligible_peer_windows": 0,
+            "ineligible_peer_windows": 0
+          },
           "failures": [
             "no-received-baseline",
             "insufficient-qualified-count",
@@ -24818,6 +26933,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 19,
+            "within_activity_support_packets": 137,
+            "eligible_peer_windows": 17,
+            "ineligible_peer_windows": 9
+          },
           "failures": []
         },
         {
@@ -24827,6 +26951,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24836,6 +26969,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24845,6 +26987,15 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 0,
+            "within_activity_support_packets": 156,
+            "eligible_peer_windows": 26,
+            "ineligible_peer_windows": 0
+          },
           "failures": []
         },
         {
@@ -24854,10 +27005,19 @@
           "rejected_quality_packets": 0,
           "qualified_span_s": 115,
           "model_fitted": true,
+          "post_baseline": {
+            "received_packets": 156,
+            "low_quality_packets": 0,
+            "no_model_packets": 0,
+            "outside_activity_support_packets": 4,
+            "within_activity_support_packets": 152,
+            "eligible_peer_windows": 23,
+            "ineligible_peer_windows": 3
+          },
           "failures": []
         }
       ],
-      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
+      "limitation": "Descriptive audit of the current detector calibration admission on normalized received packets. Missing baseline packets and low quality are separate counts. Post-baseline packet categories are exclusive in quality/model/activity-support order. Within-support packets are not necessarily eligible window votes: one unsupported packet can exclude a whole peer-window. Entirely unobserved devices are unknown. A fitted model does not establish representative calibration, prediction accuracy, causal or clinical validity."
     }
   ],
   "paired_baseline": {
