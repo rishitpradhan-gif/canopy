@@ -15,3 +15,27 @@ test('invalid replay configurations reject before producing a capsule',async()=>
  for(const opts of [{scenario:'unknown',seed:1001},{scenario:'shared-event',seed:0},{scenario:'shared-event',seed:1.5}])await assert.rejects(stressReplay(opts),/Invalid/);
  const invalid=spawnSync(process.execPath,['scripts/replay-stress.mjs','--unexpected','value'],{encoding:'utf8'});assert.notEqual(invalid.status,0);assert.match(invalid.stderr,/Invalid replay arguments/);
 });
+
+test('verification replays stored evidence and rejects altered results, including on legacy capsules',async t=>{
+ const dir=await mkdtemp(join(tmpdir(),'canopy-verify-'));t.after(()=>rm(dir,{recursive:true,force:true}));const path=join(dir,'capsule.json');
+ const original=await stressReplay({scenario:'baseline-starved',seed:1001});
+ const run=async capsule=>{
+  await writeFile(path,JSON.stringify(capsule));return spawnSync(process.execPath,['scripts/verify-stress.mjs',path],{encoding:'utf8'});
+ };
+ const valid=await run(original);assert.equal(valid.status,0,valid.stderr);
+ assert.deepEqual(JSON.parse(valid.stdout),{verified:true,baseline_audit_checked:true});
+ for(const [field,alter] of [
+  ['settings',c=>c.settings.z_threshold++],
+  ['report',c=>c.report.summary.shared_windows++],
+  ['truth_windows',c=>c.research.truth_windows.pop()],
+  ['exact_metrics',c=>c.research.exact_metrics.fn--],
+  ['coverage',c=>c.research.coverage.truth_windows--],
+  ['baseline_audit',c=>c.research.baseline_audit.devices[0].post_baseline.received_packets--]
+ ]){
+  const changed=structuredClone(original);alter(changed);
+  const rejected=await run(changed);assert.equal(rejected.status,1);assert.match(rejected.stderr,new RegExp('Replay mismatch in '+field));
+ }
+ const legacy=structuredClone(original);delete legacy.research.baseline_audit;
+ const older=await run(legacy);assert.equal(older.status,0,older.stderr);
+ assert.equal(JSON.parse(older.stdout).baseline_audit_checked,false);
+});

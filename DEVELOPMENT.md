@@ -10,7 +10,7 @@ The owner requested a daily development run. A native app heartbeat named **Deve
 npm run automate
 ```
 
-On this review branch this discovers all test modules (68 tests currently), runs 140 seeded recordings × nine analyses, then writes a separate 140-recording nonlinear stress evaluation. Reports include source hashes, settings, seeds, outcomes, and explicit clean-fixture regression gates. Failed gates must block release; preserve the failure report. The stress results are diagnostic, without a performance pass threshold. Run the Chrome test when browser-facing behavior changes. A preview on port 4435 is needed for that test; stop owned previews afterward.
+On this review branch this discovers all test modules (69 tests currently), runs 140 seeded recordings × nine analyses, then writes a separate 140-recording nonlinear stress evaluation. Reports include source hashes, settings, seeds, outcomes, and explicit clean-fixture regression gates. Failed gates must block release; preserve the failure report. The stress results are diagnostic, without a performance pass threshold. Run the Chrome test when browser-facing behavior changes. A preview on port 4435 is needed for that test; stop owned previews afterward.
 
 The optional scientific environment can be recreated with Python 3.12+ in a disposable environment, installing `research/requirements-lock.txt`, then running `python research/compare.py`. Do not add those packages to the zero-dependency runtime. Four library stacks are exercised, not external language models. `docs/stack-comparison.json` describes the incompatible objectives and limits of their exploratory scores.
 
@@ -147,3 +147,10 @@ Per-device replay audits now partition post-baseline received packets into exclu
 A retained mixed-support regression shows 155 within-support packets and one outside-support packet yielding 25 eligible windows and one ineligible window; that single unsupported packet prevents its full peer-window from voting. Other fixtures check low-quality precedence on an uncalibrated device, an entirely outside-support device, exact activity-margin inclusion, partition conservation and unchanged analysis. Counts describe received records only, not missing expected evidence. Runtime detector and browser assets are unchanged; no hosted preview or sharing update is appropriate.
 
 Validation passed: all 68 core/API/research/packaging tests, 140 sensitivity recordings × nine analyses and 140 diagnostic stress recordings. Original stress records and summaries remained unchanged; all twenty retained calibration-loss audits conserve their per-device post-baseline packet partitions. No physical-device, clinical or causal validation was performed. Browser tests were not repeated because runtime/interface assets are unchanged.
+
+
+## 2026-12-09 verify saved stress evidence
+
+The toolkit now verifies a saved synthetic replay from its embedded packets and latent schedule. The command recomputes the report, truth windows, exact metrics, expected-domain coverage, and calibration audit where present. It reports the first inconsistent field and exits unsuccessfully. The verifier supports the earlier capsule formats with no audit or with only the original calibration fields. It uses the default stress settings and current analysis code, so changes to analytical semantics may require the original checkout. A successful check establishes internal agreement with the supplied inputs. Source hashes and the origin or authenticity of those inputs require separate verification.
+
+Validation passed on retry after an existing API test hit a loopback fetch failure. Its diagnostic is retained locally. All 69 tests, 1,260 sensitivity analyses, and 140 synthetic stress recordings completed. Prior records, summaries, and calibration audits matched. Replays generated from the two older source revisions passed verification. Browser and detector code were outside the scope of this change.
