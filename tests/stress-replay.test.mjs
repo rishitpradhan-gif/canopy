@@ -39,3 +39,25 @@ test('verification replays stored evidence and rejects altered results, includin
  const older=await run(legacy);assert.equal(older.status,0,older.stderr);
  assert.equal(JSON.parse(older.stdout).baseline_audit_checked,false);
 });
+
+test('seed regeneration detects coherent replays relabeled with a different seed or scenario',async t=>{
+ const dir=await mkdtemp(join(tmpdir(),'canopy-regenerate-'));
+ t.after(()=>rm(dir,{recursive:true,force:true}));
+ const path=join(dir,'capsule.json');
+ const original=await stressReplay({scenario:'baseline-starved',seed:1001});
+ const run=(...flags)=>spawnSync(process.execPath,['scripts/verify-stress.mjs',path,...flags],{encoding:'utf8'});
+ await writeFile(path,JSON.stringify(original));
+ const valid=run('--regenerate');
+ assert.equal(valid.status,0,valid.stderr);
+ assert.equal(JSON.parse(valid.stdout).generator_match,true);
+ for(const labels of [{seed:1002},{scenario:'shared-event'}]){
+  const capsule=structuredClone(original);
+  Object.assign(capsule.research,labels);
+  Object.assign(capsule.dataset.provenance,labels);
+  await writeFile(path,JSON.stringify(capsule));
+  assert.equal(run().status,0,'embedded evidence still recomputes');
+  const rejected=run('--regenerate');
+  assert.equal(rejected.status,1);
+  assert.match(rejected.stderr,/dataset disagrees with the current generator/);
+ }
+});

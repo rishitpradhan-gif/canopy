@@ -3,9 +3,9 @@ import {isDeepStrictEqual} from 'node:util';
 import {DEFAULTS, evaluate} from '../dist/core.mjs';
 import {analyzeWithBaselineAudit} from '../research/baseline-audit.mjs';
 import {expectedCoverage} from '../research/coverage.mjs';
-import {physicalWindowTruth} from '../research/stress-generator.mjs';
+import {physicalWindowTruth, stressRecording} from '../research/stress-generator.mjs';
 
-async function verify(path) {
+async function verify(path, regenerate) {
   const file = await open(path, 'r');
   let capsule;
   try {
@@ -26,6 +26,16 @@ async function verify(path) {
   if (capsule?.schema !== 'canopy-capsule/1' || research?.schema !== 'canopy-stress-replay/1' ||
       dataset?.provenance?.kind !== 'synthetic' || !Array.isArray(dataset.provenance.latent)) {
     throw Error('Expected a synthetic stress replay capsule');
+  }
+  if (regenerate) {
+    const {scenario, seed} = research;
+    if (typeof scenario !== 'string' || !Number.isSafeInteger(seed)) {
+      throw Error('Replay regeneration requires a scenario and integer seed');
+    }
+    const expected = stressRecording({scenario, seed});
+    if (!isDeepStrictEqual(dataset, expected)) {
+      throw Error('Replay dataset disagrees with the current generator for the recorded scenario and seed');
+    }
   }
   if (!isDeepStrictEqual(settings, DEFAULTS)) throw Error('Replay mismatch in settings');
   const {report, baseline_audit} = analyzeWithBaselineAudit(dataset, settings);
@@ -49,12 +59,15 @@ async function verify(path) {
     }
     check('baseline_audit', savedAudit, baseline_audit);
   }
-  console.log(JSON.stringify({verified:true, baseline_audit_checked:savedAudit !== undefined}));
+  console.log(JSON.stringify({verified:true, baseline_audit_checked:savedAudit !== undefined, ...(regenerate ? {generator_match:true} : {})}));
 }
 
 try {
-  if (process.argv.length !== 3) throw Error('Usage: node scripts/verify-stress.mjs <capsule.json>');
-  await verify(process.argv[2]);
+  const [path, flag, ...extra] = process.argv.slice(2);
+  if (!path || extra.length || (flag !== undefined && flag !== '--regenerate')) {
+    throw Error('Usage: node scripts/verify-stress.mjs <capsule.json> [--regenerate]');
+  }
+  await verify(path, flag === '--regenerate');
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;

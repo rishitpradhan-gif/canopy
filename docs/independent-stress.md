@@ -122,3 +122,5 @@ The same object reports eligible and ineligible peer-windows from the detector o
 ### Verify a saved replay
 
 Run `node scripts/verify-stress.mjs baseline-miss.json` from the toolkit. The verifier recomputes the saved evidence from the embedded synthetic packets and latent schedule using the current analysis code and default stress settings. It exits with an error identifying the first field that disagrees. Earlier capsules without an audit are supported and report that the audit check was skipped. This checks internal consistency. Source provenance and the origin of the inputs require separate verification.
+
+Use `node scripts/verify-stress.mjs baseline-miss.json --regenerate` to also check that the recorded scenario and seed reproduce the complete dataset with the current generator. If an older capsule fails this check, use the generator revision that created it. Running without the flag still checks the evidence against the capsule's embedded inputs.

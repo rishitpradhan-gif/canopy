@@ -10,7 +10,7 @@ The owner requested a daily development run. A native app heartbeat named **Deve
 npm run automate
 ```
 
-On this review branch this discovers all test modules (69 tests currently), runs 140 seeded recordings × nine analyses, then writes a separate 140-recording nonlinear stress evaluation. Reports include source hashes, settings, seeds, outcomes, and explicit clean-fixture regression gates. Failed gates must block release; preserve the failure report. The stress results are diagnostic, without a performance pass threshold. Run the Chrome test when browser-facing behavior changes. A preview on port 4435 is needed for that test; stop owned previews afterward.
+On this review branch this discovers all test modules (70 tests currently), runs 140 seeded recordings × nine analyses, then writes a separate 140-recording nonlinear stress evaluation. Reports include source hashes, settings, seeds, outcomes, and explicit clean-fixture regression gates. Failed gates must block release; preserve the failure report. The stress results are diagnostic, without a performance pass threshold. Run the Chrome test when browser-facing behavior changes. A preview on port 4435 is needed for that test; stop owned previews afterward.
 
 The optional scientific environment can be recreated with Python 3.12+ in a disposable environment, installing `research/requirements-lock.txt`, then running `python research/compare.py`. Do not add those packages to the zero-dependency runtime. Four library stacks are exercised, not external language models. `docs/stack-comparison.json` describes the incompatible objectives and limits of their exploratory scores.
 
@@ -154,3 +154,10 @@ Validation passed: all 68 core/API/research/packaging tests, 140 sensitivity rec
 The toolkit now verifies a saved synthetic replay from its embedded packets and latent schedule. The command recomputes the report, truth windows, exact metrics, expected-domain coverage, and calibration audit where present. It reports the first inconsistent field and exits unsuccessfully. The verifier supports the earlier capsule formats with no audit or with only the original calibration fields. It uses the default stress settings and current analysis code, so changes to analytical semantics may require the original checkout. A successful check establishes internal agreement with the supplied inputs. Source hashes and the origin or authenticity of those inputs require separate verification.
 
 Validation passed on retry after an existing API test hit a loopback fetch failure. Its diagnostic is retained locally. All 69 tests, 1,260 sensitivity analyses, and 140 synthetic stress recordings completed. Prior records, summaries, and calibration audits matched. Replays generated from the two older source revisions passed verification. Browser and detector code were outside the scope of this change.
+
+
+## 2026-12-10 check replay seeds against the generator
+
+The replay verifier accepts `--regenerate` to rebuild the entire synthetic dataset, including packets and latent truth, from its recorded scenario and seed. This catches mislabeled replays whose derived fields still agree with their embedded inputs. The check is opt-in because matching dataset values and metadata depends on the generator revision. It establishes agreement with the current generator. Publisher authenticity and hardware validation remain outside its scope.
+
+All 70 tests, 1,260 sensitivity analyses, and 140 synthetic stress recordings completed. Prior records, summaries and calibration audits matched. The existing false flags and missed windows are preserved. CLI and research files changed, so browser validation and preview deployment were outside this update.
