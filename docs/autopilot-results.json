@@ -1,7 +1,7 @@
 {
   "schema": "canopy-pipeline/1",
   "engine": "0.2.0",
-  "created_at": "2026-12-10T18:07:24.752Z",
+  "created_at": "2026-12-12T00:56:49.236Z",
   "node": "v22.17.1",
   "source_hashes": {
     "cli.mjs": "8e93f5c6ce755deec1b0406a8b302c2c78fc94abe55e0703f9f46db2f707517e",
@@ -15,7 +15,7 @@
     "research/stress-replay.mjs": "fc78dca4a1b4810a435a60390556e6782ec164bfcb301371c8e145e12052e12d",
     "research/window-matching.mjs": "15f87bb7e622a9611dac708545632928974162766b5dccfbdb69a94b5b7973bb",
     "scripts/autopilot.mjs": "b0fd01903597d05d5dad83cb9fba485aa94da1a2de09cfcedf996254384d948e",
-    "scripts/package.py": "ee808bda76cccd3fc5ced920e9e2d4d52abafc893b21916cb0656b1e93cae5f4",
+    "scripts/package.py": "b5971215ab14f3cf1373a41ff1dcd82d61c8a26bdd45d53b1e7fd1f4e4b2471d",
     "scripts/replay-stress.mjs": "80392995a3698b9f0890d395c5e901af131ba9e767a2b0e0d922045c80feaf22",
     "scripts/run-pipeline.mjs": "ab70cb85ebfc198b3909c3fcca23aa279003a4e2be466a2795bf493a88f03172",
     "scripts/source-hashes.mjs": "a96daca244336a761f16c05ce32012dbda43defe1673eb008171ca01c2070fcf",
@@ -29,7 +29,7 @@
     "tests/core.test.mjs": "d4b6675be691e85e79693e94c6ab18fa448a19e936588d901b195125d6b0e441",
     "tests/coverage.test.mjs": "326bf6c756806d0261933cf179dfede50ca1486dab1575c646be89a8d38a0743",
     "tests/evidence.test.mjs": "7148c1ac1faccda6742c41e51d62f0d5a94ebcfee838d654443107b41b3dcc9f",
-    "tests/package.test.mjs": "899dcf8d5b611db02d8da807407a33bc42d85f446c87dc9d162a0b4bbe54a8aa",
+    "tests/package.test.mjs": "bc11216eb724eadbddc2fadc1464f20f84e79ea79e4251e8b16a7c6cb97556ed",
     "tests/pipeline-status.test.mjs": "0affae1e8daf82b03d3283a52ef7b68910559a6b127d0195365a7396d3ea4d7c",
     "tests/recording-summary.test.mjs": "ba22061020b7248b5eb7e423210e3b7366ff8cec147a74963e78b4d07ceb4578",
     "tests/server.test.mjs": "acf39c08c750b8af955753287c334545d7e03c78aff15488754356a125b667cb",

@@ -1,7 +1,9 @@
 from pathlib import Path
-from zipfile import ZipFile, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 import hashlib
 import os
+import shutil
+import stat
 import tempfile
 
 root = Path(__file__).resolve().parents[1]
@@ -33,8 +35,15 @@ fd, temporary = tempfile.mkstemp(prefix='.canopy-', suffix='.zip', dir=out)
 os.close(fd)
 try:
     with ZipFile(temporary, 'w', ZIP_DEFLATED) as z:
-        for source in files:
-            z.write(source, 'canopy/' + str(source.relative_to(root)))
+        for source in sorted(files, key=lambda path: path.relative_to(root).as_posix()):
+            name = 'canopy/' + source.relative_to(root).as_posix()
+            entry = ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            entry.create_system = 3  # Unix metadata on every build host.
+            entry.external_attr = (stat.S_IFREG | 0o644) << 16
+            entry.compress_type = ZIP_DEFLATED
+            entry.file_size = source.stat().st_size
+            with source.open('rb') as contents, z.open(entry, 'w') as member:
+                shutil.copyfileobj(contents, member)
     os.replace(temporary, target)
 finally:
     Path(temporary).unlink(missing_ok=True)

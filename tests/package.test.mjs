@@ -1,4 +1,4 @@
-import {test} from 'node:test';import assert from 'node:assert/strict';import {mkdtemp,mkdir,writeFile,copyFile,rm,symlink,readFile} from 'node:fs/promises';import {tmpdir} from 'node:os';import {join} from 'node:path';import {spawnSync} from 'node:child_process';
+import {test} from 'node:test';import assert from 'node:assert/strict';import {mkdtemp,mkdir,writeFile,copyFile,rm,symlink,readFile,chmod,utimes} from 'node:fs/promises';import {tmpdir} from 'node:os';import {join} from 'node:path';import {spawnSync} from 'node:child_process';
 test('release package excludes local diagnostics and hidden files while retaining reproducible evidence',async t=>{
  const root=await mkdtemp(join(tmpdir(),'canopy-package-'));t.after(()=>rm(root,{recursive:true,force:true}));
  for(const dir of ['scripts','dist','docs/pipeline-failures','tests','research'])await mkdir(join(root,dir),{recursive:true});
@@ -11,15 +11,22 @@ test('release package excludes local diagnostics and hidden files while retainin
  assert(names.includes('canopy/docs/benchmark-full.json'));assert(names.includes('canopy/dist/index.html'));assert(!names.includes('canopy/docs/pipeline-status.json'));assert(!names.some(n=>n.includes('pipeline-failures')));assert(!names.some(n=>n.includes('.env')));assert(!names.some(n=>n.includes('aliased-')),'symbolic links must not reintroduce excluded files');
  const archive=join(root,'dist/downloads/canopy-local.zip'),before=await readFile(archive);
  const checksum=await readFile(join(root,'dist/downloads/SHA256SUMS.txt'));
+ const readme=join(root,'README.md');
+ await chmod(readme,0o755);
+ await utimes(readme,new Date('2002-02-03T04:05:06Z'),new Date('2002-02-03T04:05:06Z'));
+ const rebuilt=spawnSync('python3',[join(root,'scripts/package.py')],{encoding:'utf8',env:{...process.env,TZ:'UTC'}});
+ assert.equal(rebuilt.status,0,rebuilt.stderr);
+ assert.equal(Buffer.compare(await readFile(archive),before),0,'checkout mode and timestamps must not alter ZIP bytes');
+ assert.deepEqual(await readFile(join(root,'dist/downloads/SHA256SUMS.txt')),checksum);
  const interrupted=spawnSync('python3',['-c',`import runpy,sys,zipfile
-original=zipfile.ZipFile.write
+original=zipfile.ZipFile.open
 count=0
 def fail(self,*args,**kwargs):
  global count
  count+=1
  if count==2: raise OSError('synthetic archive write failure')
  return original(self,*args,**kwargs)
-zipfile.ZipFile.write=fail
+zipfile.ZipFile.open=fail
 runpy.run_path(sys.argv[1],run_name='__main__')`,join(root,'scripts/package.py')],{encoding:'utf8'});
  assert.notEqual(interrupted.status,0);assert.match(interrupted.stderr,/synthetic archive write failure/);assert.deepEqual(await readFile(archive),before);assert.deepEqual(await readFile(join(root,'dist/downloads/SHA256SUMS.txt')),checksum);
  const temporaryFiles=spawnSync('python3',['-c',`import pathlib,sys;print(len(list(pathlib.Path(sys.argv[1]).glob('.canopy-*'))))`,join(root,'dist/downloads')],{encoding:'utf8'});assert.equal(temporaryFiles.stdout.trim(),'0');

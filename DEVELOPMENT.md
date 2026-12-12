@@ -161,3 +161,11 @@ Validation passed on retry after an existing API test hit a loopback fetch failu
 The replay verifier accepts `--regenerate` to rebuild the entire synthetic dataset, including packets and latent truth, from its recorded scenario and seed. This catches mislabeled replays whose derived fields still agree with their embedded inputs. The check is opt-in because matching dataset values and metadata depends on the generator revision. It establishes agreement with the current generator. Publisher authenticity and hardware validation remain outside its scope.
 
 All 70 tests, 1,260 sensitivity analyses, and 140 synthetic stress recordings completed. Prior records, summaries and calibration audits matched. The existing false flags and missed windows are preserved. CLI and research files changed, so browser validation and preview deployment were outside this update.
+
+## 2026-12-11 reproducible toolkit archives
+
+The ZIP now sorts member paths and uses fixed timestamps and file modes. This removes checkout time, time zone and filesystem permission differences from the download checksum. The packaging regression changes a fixture's timestamp and mode and checks for identical archive bytes and SHA-256. The interrupted-write case still checks that staging preserves the previous download.
+
+Matching builds require identical included file contents and the same compression implementation. Rerunning the evaluations changes report timestamps, which changes the included bytes.
+
+All 70 tests, 1,260 sensitivity analyses and 140 synthetic stress recordings completed. Prior records, summaries and audits matched. Two builds across different time zones produced identical archives. The downloadable toolkit passed SHA-256, ZIP, extracted CLI, challenge and loopback checks. The change applies to the review-branch download. Browser and hosted preview checks were outside its scope.
